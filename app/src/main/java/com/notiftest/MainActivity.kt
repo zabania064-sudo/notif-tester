@@ -50,6 +50,42 @@ class MainActivity : Activity() {
             "Your PowerPlus bill could be 20% lower — switch plans today!"),
         Scenario("Other: shipped", "ShopApp",
             "Your order #48291 has been shipped and arrives Friday."),
+        // --- Email styles (title = sender, text = subject/snippet) ---
+        Scenario("Email bill: Meralco", "Meralco",
+            "Your electricity bill of ₱2,450 is due on Oct 20."),
+        Scenario("Email bill: Netflix sub", "Netflix",
+            "Your monthly subscription of \$15.49 renews on Nov 1."),
+        Scenario("Email bill: ConEd (US)", "Con Edison",
+            "Your bill of \$89.99 is now due."),
+        Scenario("Email promo: Lazada", "Lazada",
+            "11.11 Big Sale: up to 90% off selected items!"),
+        Scenario("Email tricky: receipt", "Netflix",
+            "Your receipt: payment of \$15.49 was successful."),
+        Scenario("Email reminder: calendar", "Google Calendar",
+            "Reminder: Dentist appointment tomorrow at 3pm."),
+        Scenario("Email other: payslip", "HR Team",
+            "Your payslip for October is available."),
+        // --- SMS styles ---
+        Scenario("SMS bill: PLDT", "PLDT",
+            "Your bill amounting to ₱1,299 is due on Nov 5."),
+        Scenario("SMS bill: Meralco warn", "MERALCO",
+            "Bill ₱2,480 due Oct 15. Avoid disconnection, pay now."),
+        Scenario("SMS OTP: GCash", "GCash",
+            "Your OTP is 112233. Valid for 5 minutes."),
+        Scenario("SMS promo (tricky)", "2222",
+            "Get 20% off your next order. Use code SAVE20. T&Cs apply."),
+        Scenario("SMS reminder", "Clinic",
+            "Reminder: Your doctor's appointment is tomorrow at 9am."),
+        // --- Missed calls ---
+        Scenario("Missed call", "Phone",
+            "Missed call from +639171234567."),
+        Scenario("Missed calls x2", "Phone",
+            "2 missed calls from Mama."),
+        // --- Hard cases ---
+        Scenario("Tricky: truncated bill", "Meralco",
+            "Your Meralco bill of ₱2..."),
+        Scenario("Tricky: vague due soon", "Power Co",
+            "Reminder: your bill is due soon."),
     )
 
     private var nextId = 1
